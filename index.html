@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMPRO Conecta - Boletín Interno</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f7fa;
+            color: #1b2b57;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #e3e8f0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            color: #003eaa;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #003eaa;
+            font-weight: bold;
+        }
+
+        /* Contenido */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            margin-bottom: 40px;
+            color: #485a7b;
+        }
+
+        /* Tarjetas */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        .card h3 {
+            margin-top: 10px;
+            font-size: 22px;
+            color: #003eaa;
+        }
+
+        .card p {
+            font-size: 15px;
+            color: #4a5873;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            background: #003eaa;
+            color: white;
+            text-align: center;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>IMPRO Conecta</h1>
+        <nav>
+            <a href="#noticias">Noticias</a>
+            <a href="#exito">Éxito</a>
+            <a href="#bienestar">Bienestar</a>
+            <a href="#responsabilidad">Responsabilidad</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <p class="subtitle">Boletín mensual de información general</p>
+
+        <div class="grid">
+
+            <!-- Noticias -->
+            <div class="card" id="noticias">
+                <img src="https://cdn-icons-png.flaticon.com/512/61/61012.png" width="55">
+                <h3>Noticias</h3>
+                <p>Accede a noticias, eventos y novedades de la planta.</p>
+            </div>
+
+            <!-- Éxito -->
+            <div class="card" id="exito">
+                <img src="https://cdn-icons-png.flaticon.com/512/992/992700.png" width="55">
+                <h3>Éxito</h3>
+                <p>Conoce premios, reconocimientos y metas alcanzadas.</p>
+            </div>
+
+            <!-- Bienestar -->
+            <div class="card" id="bienestar">
+                <img src="https://cdn-icons-png.flaticon.com/512/833/833472.png" width="55">
+                <h3>Bienestar</h3>
+                <p>Consejos para tu bienestar físico y mental.</p>
+            </div>
+
+            <!-- Responsabilidad -->
+            <div class="card" id="responsabilidad">
+                <img src="https://cdn-icons-png.flaticon.com/512/3076/3076921.png" width="55">
+                <h3>Responsabilidad</h3>
+                <p>Descubre acciones sustentables y valores corporativos.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        IMPRO México — Boletín interno · 2025
+    </footer>
+
+</body>
+</html>
